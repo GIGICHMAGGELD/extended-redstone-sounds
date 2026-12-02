@@ -1,2 +1,3 @@
-# extended-redstone-sounds
-A Fabric 1.21.11 client-side Minecraft mod for configurable extended redstone and villager sounds.
+# Lasch Detector
+
+A client-side Fabric mod for Minecraft 1.21.11 that helps nearby redstone and villager sounds travel farther and remain configurable.
